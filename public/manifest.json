@@ -1,0 +1,44 @@
+{
+	"name": "Jeevandhara",
+	"short_name":"Jeevandhara",
+	"icons": [
+		{
+			"src": "favicon.ico",
+			"sizes": "64x64 32x32 24x24 16x16",
+			"type": "image/x-icon"
+		},
+		{
+			"src": "/icon16.png",
+			"sizes": "16x16",
+			"type": "image/png",
+			"density": "1.0"
+		},
+		{
+			"src": "/icon36.png",
+			"sizes": "36x36",
+			"type": "image/png",
+			"density": "2.0"
+		},
+		{
+			"src": "/icon72.png",
+			"sizes": "72x72",
+			"type": "image/png"
+		},
+		{
+			"src": "/icon144.png",
+			"sizes": "144x144",
+			"type": "image/png",
+			"purpose": "any maskable"
+		},
+		{
+			"src": "icon512.png",
+			"type": "image/png",
+			"sizes": "512x512"
+		}
+	],
+	"start_url": ".",
+	"display": "standalone",
+	"theme_color": "#000000",
+	"background_color": "#ffffff"
+}
+
